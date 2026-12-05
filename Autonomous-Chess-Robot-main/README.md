@@ -401,12 +401,6 @@ Contributions are welcome! Please:
 - No endgame tablebases (would improve late-game play)
 - FEN support without move history (chess960 not supported)
 
-## Contact & Support
-
-For questions, issues, or suggestions:
-- Create an Issue on GitHub
-- Contact: riturajs379@gmail.com
-- https://www.linkedin.com/feed/update/urn:li:activity:7460333421207220224/
 ## Acknowledgments
 
 - Chess rules and FEN implementation based on standard chess notation
