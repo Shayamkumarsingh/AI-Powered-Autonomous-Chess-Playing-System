@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.obj
+*.o
+.vscode/
+.idea/
+venv/
+.venv/
+**/tmp_jitter/
+**/tmp_move/
