@@ -399,7 +399,7 @@ Contributions are welcome! Please:
 - Vision system assumes standard lighting conditions
 - Robot arm limited to chess board workspace
 - No endgame tablebases (would improve late-game play)
-- FEN support without move history (chess960 not supported)
+- FEN support without move history (chess960 not supported).
 
 ## Acknowledgments
 
